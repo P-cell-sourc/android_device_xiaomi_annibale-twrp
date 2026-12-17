@@ -80,4 +80,47 @@
         <version>33</version>
         <version>34</version>
     </system-sdk>
+    <!--
+        Recovery-mode servicemanager only reads this file (getRecoveryHalManifest),
+        not /vendor/etc/vintf. Any HAL that must register in recovery has to be
+        declared here, otherwise servicemanager rejects its registration with
+        EX_ILLEGAL_ARGUMENT and the HAL aborts. Mirrors the vendor manifest.
+    -->
+    <hal format="aidl">
+        <name>android.hardware.security.keymint</name>
+        <fqname>IKeyMintDevice/default</fqname>
+        <fqname>IKeyMintDevice/strongbox</fqname>
+        <fqname>IRemotelyProvisionedComponent/default</fqname>
+        <fqname>IRemotelyProvisionedComponent/strongbox</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>android.hardware.security.sharedsecret</name>
+        <fqname>ISharedSecret/default</fqname>
+        <fqname>ISharedSecret/strongbox</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>android.hardware.security.secureclock</name>
+        <fqname>ISecureClock/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>android.hardware.gatekeeper</name>
+        <fqname>IGatekeeper/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>android.hardware.weaver</name>
+        <fqname>IWeaver/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>android.hardware.secure_element</name>
+        <fqname>ISecureElement/eSE1</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>android.hardware.health</name>
+        <version>2</version>
+        <fqname>IHealth/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>vendor.qti.hardware.qseecom</name>
+        <fqname>IQSEECom/default</fqname>
+    </hal>
 </manifest>
