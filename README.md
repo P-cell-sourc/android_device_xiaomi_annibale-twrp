@@ -1,10 +1,10 @@
-# OrangeFox Recovery For POCO F8 Pro (annibale)
+# OrangeFox Recovery For 红米 k90 (annibale)
 
-The **POCO F8 Pro** is a flagship smartphone released in early 2026, powered by the Snapdragon 8 Elite chipset, a 6.59-inch 120Hz AMOLED display, and a large 6,210 mAh battery with 100W fast charging.
+The **红米 k90** is a flagship smartphone released in early 2026, powered by the Snapdragon 8 Elite chipset, a 6.59-inch 120Hz AMOLED display, and a large 6,210 mAh battery with 100W fast charging.
 
 ## Device specifications
 
-Device                  | POCO F8 Pro
+Device                  | 红米 k90
 :-----------------------|:-------------------------------------
 SoC                     | Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)
 Board                   | `sun`
